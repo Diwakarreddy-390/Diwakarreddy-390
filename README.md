@@ -33,6 +33,6 @@ An enthusiastic Electronics and Communication Engineering Graduate specialized i
 
 ## 🤝 Connect With Me
 
-- 💼 [LinkedIn](https://linkedin.com/in/diwakar-reddy-1928b1233)
+- 💼 [LinkedIn](www.linkedin.com/in/mittapalli-diwakar-reddy-32645b364)
 - 📧 diwakarreddy926@gmail.com
 - 🌐 [Portfolio Website](https://diwakarreddy-390.github.io/my-portfolio/)
